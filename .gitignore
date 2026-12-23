@@ -1,3 +1,17 @@
 build/
 *.o
 *.exe
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+coverage/
+dist/
